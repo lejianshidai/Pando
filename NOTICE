@@ -46,3 +46,9 @@ No Remodex relay or app-server transport is included.
 nanoMuse is not affiliated with, endorsed by, or derived from Meta
 Platforms, Inc. or its Muse product. "Muse" is a trademark of Meta
 Platforms, Inc.
+
+----
+Pando modifications (2026): renamed the project and its source identifiers to Pando,
+added on-device MLX models to the main agent loop (PandoLocalAgentProvider,
+PandoLocalModelsView), vendored the iSH tree under deps/ish, and added a GitHub
+Actions build. These modifications are licensed under GPL-3.0-or-later.
